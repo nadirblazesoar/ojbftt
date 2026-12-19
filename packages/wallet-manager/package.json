@@ -1,0 +1,62 @@
+{
+  "name": "@boosty/mcp-wallet-manager",
+  "version": "0.1.0",
+  "description": "HD wallet management, secure key storage, and fund distribution for Solana",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup && tsc --emitDeclarationOnly --declaration --composite false --incremental false --outDir dist",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "ts-node src/database/migrations/run.ts"
+  },
+  "dependencies": {
+    "@boosty/mcp-shared": "workspace:*",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.98.4",
+    "bip39": "^3.1.0",
+    "bs58": "^5.0.0",
+    "drizzle-orm": "^0.45.2",
+    "ed25519-hd-key": "^2.0.0",
+    "pg": "^8.22.0",
+    "pino": "^8.21.0",
+    "postgres": "^4.3.0",
+    "tweetnacl": "^1.0.3",
+    "uuid": "^14.0.3",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.20.3",
+    "@types/uuid": "^9.0.8",
+    "drizzle-kit": "^0.31.11",
+    "ts-node": "^10.9.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "keywords": [
+    "solana",
+    "wallet",
+    "hd-wallet",
+    "bip39",
+    "bip44",
+    "key-management",
+    "defi"
+  ],
+  "license": "MIT"
+}

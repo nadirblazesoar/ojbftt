@@ -1,0 +1,55 @@
+{
+  "name": "@boosty/mcp-nlp-interface",
+  "version": "0.1.0",
+  "description": "NLP middleware and conversational interface for DeFi MCP servers",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@boosty/mcp-shared": "workspace:*",
+    "@xenova/transformers": "^2.17.2",
+    "compression": "^1.8.2",
+    "compromise": "^14.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "fuse.js": "^7.5.0",
+    "helmet": "^7.2.0",
+    "ioredis": "^5.11.1",
+    "natural": "^8.2.6",
+    "openai": "^7.75.0",
+    "uuid": "^14.0.3",
+    "winston": "^3.19.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/uuid": "^9.0.8",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  }
+}

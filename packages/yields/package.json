@@ -1,0 +1,39 @@
+{
+  "name": "@boosty/mcp-yields",
+  "version": "0.1.0",
+  "description": "MCP server for DeFi yield discovery and comparison",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "boosty-mcp-yields": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "jest",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.12",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist",
+    "mcp-manifest.json"
+  ],
+  "keywords": [
+    "mcp",
+    "defi",
+    "yields",
+    "apy",
+    "defillama"
+  ],
+  "license": "MIT"
+}

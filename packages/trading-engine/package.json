@@ -1,0 +1,89 @@
+{
+  "name": "@boosty/mcp-trading-engine",
+  "version": "1.0.0",
+  "description": "Solana DEX integration and trading engine for DeFi MCP server",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./jupiter": {
+      "import": "./dist/jupiter/index.js",
+      "types": "./dist/jupiter/index.d.ts"
+    },
+    "./raydium": {
+      "import": "./dist/raydium/index.js",
+      "types": "./dist/raydium/index.d.ts"
+    },
+    "./orca": {
+      "import": "./dist/orca/index.js",
+      "types": "./dist/orca/index.d.ts"
+    },
+    "./pumpfun": {
+      "import": "./dist/pumpfun/index.js",
+      "types": "./dist/pumpfun/index.d.ts"
+    },
+    "./executor": {
+      "import": "./dist/executor/index.js",
+      "types": "./dist/executor/index.d.ts"
+    },
+    "./analytics": {
+      "import": "./dist/analytics/index.js",
+      "types": "./dist/analytics/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@pump-fun/pump-sdk": "^4.0.0",
+    "@pump-fun/pump-swap-sdk": "^2.1.0",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.98.4",
+    "bn.js": "^5.2.2",
+    "bs58": "^5.0.0",
+    "decimal.js": "^10.6.0",
+    "node-cache": "^5.1.2",
+    "p-retry": "^9.0.0",
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.6",
+    "@types/bs58": "^4.0.4",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.1",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "peerDependencies": {
+    "@boosty/mcp-shared": "workspace:*",
+    "@boosty/mcp-solana-core": "workspace:*"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "keywords": [
+    "solana",
+    "defi",
+    "dex",
+    "jupiter",
+    "raydium",
+    "orca",
+    "pumpfun",
+    "trading",
+    "mcp"
+  ],
+  "author": "",
+  "license": "MIT"
+}

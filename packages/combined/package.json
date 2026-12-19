@@ -1,0 +1,57 @@
+{
+  "name": "@boosty/mcp-defi",
+  "version": "0.1.0",
+  "description": "All-in-one DeFi MCP server combining prices, wallets, and yields",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "boosty-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "ts-node src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@boosty/mcp-prices": "workspace:*",
+    "@boosty/mcp-shared": "workspace:*",
+    "@boosty/mcp-wallets": "workspace:*",
+    "@boosty/mcp-yields": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "keywords": [
+    "mcp",
+    "defi",
+    "prices",
+    "wallets",
+    "yields",
+    "boosty"
+  ],
+  "license": "MIT"
+}

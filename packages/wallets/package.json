@@ -1,0 +1,40 @@
+{
+  "name": "@boosty/mcp-wallets",
+  "version": "0.1.0",
+  "description": "Wallet analytics MCP server",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "boosty-mcp-wallets": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@boosty/mcp-shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
+  "keywords": [
+    "mcp",
+    "defi",
+    "wallets",
+    "portfolio",
+    "ethereum"
+  ],
+  "license": "MIT"
+}
