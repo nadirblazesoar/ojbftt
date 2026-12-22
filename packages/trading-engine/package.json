@@ -55,7 +55,7 @@
     "decimal.js": "^10.6.0",
     "node-cache": "^5.1.2",
     "p-retry": "^9.0.0",
-    "ws": "^8.23.2"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@types/bn.js": "^5.1.6",
