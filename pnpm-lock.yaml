@@ -1,4 +1,3 @@
-# free signals: https://194-242-56-10.sslip.io/m/gh
 lockfileVersion: '6.0'
 
 settings:
@@ -82,7 +81,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/combined:
     dependencies:
@@ -99,8 +98,8 @@ importers:
         specifier: workspace:*
         version: link:../yields
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -119,7 +118,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/core-blockchain:
     dependencies:
@@ -157,8 +156,8 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       viem:
-        specifier: ^2.58.13
-        version: 2.58.13(typescript@5.9.3)(zod@4.6.7)
+        specifier: ^2.58.14
+        version: 2.58.14(typescript@5.9.3)(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -174,7 +173,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/mcp-server:
     dependencies:
@@ -191,8 +190,8 @@ importers:
         specifier: workspace:*
         version: link:../wallet-manager
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
       '@solana/web3.js':
         specifier: ^1.98.4
         version: 1.99.0(typescript@5.9.3)
@@ -218,21 +217,21 @@ importers:
         specifier: ^10.3.1
         version: 10.3.1
       viem:
-        specifier: ^2.58.13
-        version: 2.58.13(typescript@5.9.3)(zod@4.6.7)
+        specifier: ^2.58.14
+        version: 2.58.14(typescript@5.9.3)(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
     optionalDependencies:
       '@x402/core':
         specifier: ^2.20.0
-        version: 2.34.0
+        version: 2.35.0
       '@x402/evm':
         specifier: ^2.20.0
-        version: 2.34.0(typescript@5.9.3)
+        version: 2.35.0(typescript@5.9.3)
       '@x402/svm':
         specifier: ^2.20.0
-        version: 2.34.0(@solana/kit@8.7.0)(@solana/sysvars@8.7.0)(typescript@5.9.3)
+        version: 2.35.0(@solana/kit@8.7.0)(@solana/sysvars@8.7.0)(typescript@5.9.3)
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -251,7 +250,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/nlp-interface:
     dependencies:
@@ -292,8 +291,8 @@ importers:
         specifier: ^8.2.6
         version: 8.2.6
       openai:
-        specifier: ^7.75.0
-        version: 7.75.0(zod@4.6.7)
+        specifier: ^7.79.0
+        version: 7.79.0(zod@4.6.7)
       uuid:
         specifier: ^14.0.3
         version: 14.0.3
@@ -330,7 +329,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/orchestrator:
     dependencies:
@@ -382,7 +381,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/prices:
     dependencies:
@@ -390,8 +389,8 @@ importers:
         specifier: workspace:*
         version: link:../shared
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -404,7 +403,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/shared:
     dependencies:
@@ -426,7 +425,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/solana-core:
     dependencies:
@@ -443,8 +442,8 @@ importers:
         specifier: ^1.6.0
         version: 1.6.0(@metaplex-foundation/umi@1.6.0)(@solana/web3.js@1.99.0)
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
       '@pythnetwork/client':
         specifier: ^2.22.1
         version: 2.22.1(@solana/web3.js@1.99.0)(typescript@5.9.3)
@@ -484,7 +483,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/token-launcher:
     dependencies:
@@ -548,7 +547,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/trading-engine:
     dependencies:
@@ -590,7 +589,7 @@ importers:
         version: 9.0.0
       ws:
         specifier: ^8.23.0
-        version: 8.23.2
+        version: 8.23.4(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     devDependencies:
       '@types/bn.js':
         specifier: ^5.1.6
@@ -612,7 +611,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/wallet-manager:
     dependencies:
@@ -679,7 +678,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/wallets:
     dependencies:
@@ -687,8 +686,8 @@ importers:
         specifier: workspace:*
         version: link:../shared
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -704,13 +703,13 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^4.1.11
-        version: 4.1.12(@types/node@26.6.12)(vite@8.4.4)
+        version: 4.1.12(@types/node@26.6.12)(vite@8.4.5)
 
   packages/yields:
     dependencies:
       '@modelcontextprotocol/sdk':
-        specifier: ^1.32.0
-        version: 1.32.2(zod@4.6.7)
+        specifier: ^1.32.3
+        version: 1.32.3(zod@4.6.7)
     devDependencies:
       '@types/jest':
         specifier: ^30.0.0
@@ -1785,13 +1784,13 @@ packages:
       yargs: 17.7.3
     dev: false
 
-  /@hono/node-server@2.1.11(hono@4.13.23):
-    resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
+  /@hono/node-server@2.1.13(hono@4.13.27):
+    resolution: {integrity: sha512-/GunSCimhJKMmv3jREzs5qk1DlWxjETtyxlqsQBSEsG7LUUeVpD2VEwrDsCqU4jdedRodnhJpOHW/64iugnQiw==}
     engines: {node: '>=20'}
     peerDependencies:
       hono: ^4.13.16
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.27
     dev: false
 
   /@huggingface/jinja@0.2.2:
@@ -2550,8 +2549,8 @@ packages:
       '@metaplex-foundation/umi-serializers': 1.6.0
     dev: false
 
-  /@modelcontextprotocol/sdk@1.32.2(zod@4.6.7):
-    resolution: {integrity: sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==}
+  /@modelcontextprotocol/sdk@1.32.3(zod@4.6.7):
+    resolution: {integrity: sha512-S6tReHTa9RR8WYYnofFPnLG4nqKWAQV6Oso4565HRMaPf0UwwMnfjM1SM+7wwVWhnleXTxuf0C1C6CAqUjE90w==}
     engines: {node: '>=18'}
     peerDependencies:
       '@cfworker/json-schema': ^4.1.1
@@ -2560,7 +2559,7 @@ packages:
       '@cfworker/json-schema':
         optional: true
     dependencies:
-      '@hono/node-server': 2.1.11(hono@4.13.23)
+      '@hono/node-server': 2.1.13(hono@4.13.27)
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
       content-type: 1.0.5
@@ -2569,9 +2568,9 @@ packages:
       eventsource: 3.0.7
       eventsource-parser: 3.1.1
       express: 5.3.0
-      express-rate-limit: 8.7.5(express@5.3.0)
-      hono: 4.13.23
-      jose: 6.3.0
+      express-rate-limit: 8.7.6(express@5.3.0)
+      hono: 4.13.27
+      jose: 6.3.1
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.2
       raw-body: 3.0.2
@@ -2899,7 +2898,7 @@ packages:
       '@solana/spl-token': 0.4.15(@solana/web3.js@1.99.0)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)
       '@solana/web3.js': 1.99.0(typescript@5.9.3)
     optionalDependencies:
-      '@rollup/rollup-linux-x64-gnu': 5.0.4
+      '@rollup/rollup-linux-x64-gnu': 5.2.0
     transitivePeerDependencies:
       - bufferutil
       - encoding
@@ -3310,8 +3309,8 @@ packages:
     dev: true
     optional: true
 
-  /@rollup/rollup-linux-x64-gnu@5.0.4:
-    resolution: {integrity: sha512-/f+2cN4jT268l5ufKnoLAWQBWOqFUmAhz7FfNmIOp5PFC2cjlQ+8ZcldrYHq/M9LXTnLpZbM9JkYRlS1dibvNw==}
+  /@rollup/rollup-linux-x64-gnu@5.2.0:
+    resolution: {integrity: sha512-sMU7GlbBlVMt0qEkBeH7MoseSvXeAkUUB7A07XnpeMNmEZVkdC9/c/nZSR4GPSOzBf7Jytnd+hC4JF/kmzZvow==}
     cpu: [x64]
     os: [linux]
     requiresBuild: true
@@ -5705,7 +5704,7 @@ packages:
       tinyrainbow: 3.2.1
     dev: true
 
-  /@vitest/mocker@4.1.12(vite@8.4.4):
+  /@vitest/mocker@4.1.12(vite@8.4.5):
     resolution: {integrity: sha512-fKShNpKZzupWZuY0z7egydvL0sqW4INEZBEExMBMAa6izlENEVHwoXgdaTCaBZ5fwlr4xf2o1wXC83n9RpO+NA==}
     peerDependencies:
       msw: ^2.4.9
@@ -5719,7 +5718,7 @@ packages:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)
+      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)
     dev: true
 
   /@vitest/pretty-format@4.1.12:
@@ -5756,20 +5755,20 @@ packages:
       tinyrainbow: 3.2.1
     dev: true
 
-  /@x402/core@2.34.0:
-    resolution: {integrity: sha512-4cOv3NfmNOpiLVMY5H8EYPFOI6OXKds0DMZNlJX5jKkkO+352EoZjyUhsxMqTE0zXa5AQsFhby/a37o5gFJbtg==}
+  /@x402/core@2.35.0:
+    resolution: {integrity: sha512-fvA+vvC+1d5cFoWyq8L0ZFe7iO/jjsqC39u7oLRN2MXDVggoCzi1kOaKaMvjFMXUcxfctnqJb3LgwD4nblttCw==}
     requiresBuild: true
     dependencies:
       zod: 4.6.7
     dev: false
     optional: true
 
-  /@x402/evm@2.34.0(typescript@5.9.3):
-    resolution: {integrity: sha512-yzwV+88/pi1TLRkB9uzqaj3RFBwgbGbAxg3Eqe1tv13UBC9/c7qBcDQ5vX8XmyL22qhmtqrvgLiuzXgb4hEJ7w==}
+  /@x402/evm@2.35.0(typescript@5.9.3):
+    resolution: {integrity: sha512-ryfPRDbi2BnfaCrLJkT6wU2BoHfm49JbTZGFwumFUMQGwUSJ8zG4lfh7IZmybP+DQShyWqnKBPzSWXbE7H/p7w==}
     requiresBuild: true
     dependencies:
-      '@x402/core': 2.34.0
-      viem: 2.58.13(typescript@5.9.3)(zod@4.6.7)
+      '@x402/core': 2.35.0
+      viem: 2.58.14(typescript@5.9.3)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - bufferutil
@@ -5780,8 +5779,8 @@ packages:
     dev: false
     optional: true
 
-  /@x402/svm@2.34.0(@solana/kit@8.7.0)(@solana/sysvars@8.7.0)(typescript@5.9.3):
-    resolution: {integrity: sha512-+oiwIMbODW8iQSeFGE+tLyn4Ih1c957uphaU+d6UgY+9FSSfuicZZ6bT1PrYrNvJygBBGnzmkOVc5GP+HyCsXQ==}
+  /@x402/svm@2.35.0(@solana/kit@8.7.0)(@solana/sysvars@8.7.0)(typescript@5.9.3):
+    resolution: {integrity: sha512-ubYyuzZWL9ULSNA41tS9P1baomc/pZNEVdOFvjUY4/1Vz1Ne0n9eSZSITozjg/uaNtN4wPCdnRoFuqaVIaWo4g==}
     requiresBuild: true
     peerDependencies:
       '@solana/kit': '>=8.0.0'
@@ -5792,7 +5791,7 @@ packages:
       '@solana-program/token-2022': 0.16.1(@solana/kit@8.7.0)(@solana/sysvars@8.7.0)
       '@solana/kit': 8.7.0(typescript@5.9.3)
       '@solana/program-client-core': 8.6.0(typescript@5.9.3)
-      '@x402/core': 2.34.0
+      '@x402/core': 2.35.0
     transitivePeerDependencies:
       - '@solana/sysvars'
       - '@solana/zk-sdk'
@@ -7250,19 +7249,6 @@ packages:
       jest-util: 30.5.1
     dev: true
 
-  /express-rate-limit@8.7.5(express@5.3.0):
-    resolution: {integrity: sha512-wi+v38cx2EqD0JnhE/e74o5tFqKWUOAPFJIgyEiqJ8v2MNpoOAA3kI2hXYOI+YM+HE5yqbdAlVxm2GqOIeYOgA==}
-    engines: {node: '>= 16'}
-    peerDependencies:
-      express: '>= 4.11'
-    dependencies:
-      debug: 4.4.3
-      express: 5.3.0
-      ip-address: 10.7.7
-    transitivePeerDependencies:
-      - supports-color
-    dev: false
-
   /express-rate-limit@8.7.6(express@5.3.0):
     resolution: {integrity: sha512-dJhOEVq65pkGdDvM1sw/w8FbZTC+zvbfK53sW/7wXLnIaNw6p9lD9R5jz87T1XAyOKrxU8ICDlibW9VvlZ9p4Q==}
     engines: {node: '>= 16'}
@@ -7752,8 +7738,8 @@ packages:
       minimalistic-crypto-utils: 1.0.1
     dev: false
 
-  /hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  /hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
     dev: false
 
@@ -8429,8 +8415,8 @@ packages:
       - utf-8-validate
     dev: false
 
-  /jose@6.3.0:
-    resolution: {integrity: sha512-LlJZRLi7aBKfJWPFaikQ28HrxWWDU6a0j6zW0L/N+4rpZ5zdTWuf6QlBwGlsJufZuh/rajqt1Hx4JIZ6LaSqFg==}
+  /jose@6.3.1:
+    resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
     dev: false
 
   /joycon@3.1.1:
@@ -9204,8 +9190,8 @@ packages:
       platform: 1.3.6
     dev: false
 
-  /openai@7.75.0(zod@4.6.7):
-    resolution: {integrity: sha512-3QUx16NPzKNnWmV7zjj5rBLEa/hE0aya1Ywe/h50odSFRBxLUv4ibazKxeIs06WZxB/bt/vW6vJfOfX+axxfBQ==}
+  /openai@7.79.0(zod@4.6.7):
+    resolution: {integrity: sha512-7xnV6rv/rJjkCcC2KfMWVWAbsDP3n0nWm3z7AtJuigaCYBevxvTtQt5l/G+PC18hbG5fUVl3G/tHActX2SFpFA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -9246,8 +9232,8 @@ packages:
       word-wrap: 1.2.5
     dev: true
 
-  /ox@0.16.4(typescript@5.9.3)(zod@4.6.7):
-    resolution: {integrity: sha512-zqQ1ZM3uAe5oJwvkc14e+0++HU4gZwc2svTEqsHxVuBSlF9PQBVc6dIvukac0CaeB7SPaOwjDtmMAO5igq8gPw==}
+  /ox@0.16.7(typescript@5.9.3)(zod@4.6.7):
+    resolution: {integrity: sha512-jBxtEv+XdXahtWG9J2Rb+kgqFixNY/d2WahAfOhqrMLQ59x9AazQkq8bsV3JbvY0YCiQIzHWiKS6pYn3tPKqyw==}
     peerDependencies:
       fastslhdsa: ^0.1.0
       typescript: '>=5.4.0'
@@ -10854,8 +10840,8 @@ packages:
     engines: {node: '>= 0.8'}
     dev: false
 
-  /viem@2.58.13(typescript@5.9.3)(zod@4.6.7):
-    resolution: {integrity: sha512-EyAq2yJNBdXH7pi3kmpzwEq0cAScNbAj65YqAfF9/8YvckDroqVAaYJQw411mYIiMq37Eo6YMIE2PEW2M4iqHA==}
+  /viem@2.58.14(typescript@5.9.3)(zod@4.6.7):
+    resolution: {integrity: sha512-yPGwlHuYBa1cSAURpQ8wIvShpCkp3fvpoOHqk+WmoeS0xopckS9Jzu2GnJGeirD9v/rFw8Aro+v73+msz4RlMA==}
     peerDependencies:
       mppx: '>=0.17.0'
       typescript: '>=5.0.4'
@@ -10871,7 +10857,7 @@ packages:
       '@scure/bip39': 1.6.0
       abitype: 1.2.3(typescript@5.9.3)(zod@4.6.7)
       isows: 1.0.7(ws@8.23.4)
-      ox: 0.16.4(typescript@5.9.3)(zod@4.6.7)
+      ox: 0.16.7(typescript@5.9.3)(zod@4.6.7)
       typescript: 5.9.3
       ws: 8.23.4(bufferutil@4.2.0)(utf-8-validate@5.0.10)
     transitivePeerDependencies:
@@ -10881,8 +10867,8 @@ packages:
       - zod
     dev: false
 
-  /vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16):
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  /vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16):
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -10937,7 +10923,7 @@ packages:
       napi-windows-process-start-time: 0.1.0
     dev: true
 
-  /vitest@4.1.12(@types/node@26.6.12)(vite@8.4.4):
+  /vitest@4.1.12(@types/node@26.6.12)(vite@8.4.5):
     resolution: {integrity: sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==}
     engines: {node: ^20.0.0 || ^22.0.0 || >=24.0.0}
     hasBin: true
@@ -10980,7 +10966,7 @@ packages:
     dependencies:
       '@types/node': 26.6.12
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@8.4.4)
+      '@vitest/mocker': 4.1.12(vite@8.4.5)
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -10997,7 +10983,7 @@ packages:
       tinyexec: 1.5.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.1
-      vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)
+      vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(tsx@4.23.16)
       why-is-node-running: 2.3.0
     transitivePeerDependencies:
       - msw
@@ -11122,19 +11108,6 @@ packages:
     peerDependencies:
       bufferutil: ^4.0.1
       utf-8-validate: ^5.0.2
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-    dev: false
-
-  /ws@8.23.2:
-    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
     peerDependenciesMeta:
       bufferutil:
         optional: true
